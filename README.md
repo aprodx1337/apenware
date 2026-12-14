@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💸 [PROJE ADI] — Rob Rush Ultimate Hub
+# 💸 [APENWARE] — Rob Rush Ultimate Hub
 
 **The most complete, high-performance, and undetected script for Roblox: Rob Rush.**  
 Engineered for maximum dominance in combat, effortless loot tracking, and untouchable vehicle control.
