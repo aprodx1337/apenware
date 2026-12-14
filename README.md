@@ -8,7 +8,7 @@ Engineered for maximum dominance in combat, effortless loot tracking, and untouc
 [![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)]()
 [![Game](https://img.shields.io/badge/Game-Rob%20Rush-blue?style=for-the-badge)]()
 [![Version](https://img.shields.io/badge/Version-v2.0-purple?style=for-the-badge)]()
-[![Platform](https://img.shields.io/badge/Platform-PC%20%7C%20Mobile-orange?style=for-the-badge)]()
+[![Platform](https://img.shields.io/badge/Platform-PC%20%7C%20-orange?style=for-the-badge)]()
 
 </div>
 
