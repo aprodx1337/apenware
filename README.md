@@ -62,5 +62,6 @@ Engineered for maximum dominance in combat, effortless loot tracking, and untouc
 2. Join **Rob Rush**.
 3. Copy and execute the loadstring below:
 
-```lua
-loadstring(game:HttpGet("[https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)[KULLANICI_ADIN]/[REPO_ADIN]/main/loader.lua"))()
+⚠️ Disclaimer
+
+This repository is intended strictly for educational and research purposes. Use at your own risk. The developers are not responsible for any account restrictions or bans resulting from the use of this software.
