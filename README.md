@@ -14,7 +14,7 @@ Engineered for maximum dominance in combat, effortless loot tracking, and untouc
 
 ---
 
-## 🔥 Complete Feature List
+## 🔥 Features
 
 ### 🎯 Ragebot
 * **Aimbot & Silent Aim:** Precision targeting with both standard camera-assist and invisible Silent Aim bullets.
@@ -29,6 +29,7 @@ Engineered for maximum dominance in combat, effortless loot tracking, and untouc
 
 ### 👁️ Visuals (ESP)
 * **Player ESP & Chams:** Crisp wallhacks featuring bounding boxes, **Health** bars, **Distance** meters, and glowing **Chams**.
+* **HP ESP & ARMOR ESP** Clear real-time indicators showing each player's exact HP and Armor values or bars so you can judge fights before peeking.
 * **Dirty Cash ESP:** Instantly highlights all dirty cash stacks, safes, and high-value loot through walls with distance indicators.
 
 ### 🔫 Weapons
